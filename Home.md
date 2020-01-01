@@ -1,1 +1,2 @@
-Work in progress regarding importance of activation in AI.
+# Importance of the activation choice in AI.
+__WIP__
